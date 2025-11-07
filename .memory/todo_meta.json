@@ -1,0 +1,55 @@
+{
+  "todos": {
+    "Coordinator": {
+      "1": {
+        "id": "1",
+        "content": "Analisis kebutuhan sistem invoice generator",
+        "details": "Menentukan fitur-fitur utama: Invoice, Surat Jalan, Kwitansi dengan editor real-time, sistem auth, save/load documents, PDF export, printing, settings panel",
+        "status": "completed",
+        "priority": "high"
+      },
+      "2": {
+        "id": "2",
+        "content": "Setup authentication system dengan Supabase",
+        "details": "Implementasi user registration, login, session management untuk fitur save dan my documents",
+        "status": "completed",
+        "priority": "high"
+      },
+      "3": {
+        "id": "3",
+        "content": "Bangun document editor interface",
+        "details": "Membuat tabbed interface untuk Invoice, Surat Jalan, Kwitansi dengan editor text real-time, preview dokumen, dan form input data",
+        "status": "completed",
+        "priority": "high"
+      },
+      "4": {
+        "id": "4",
+        "content": "Implementasi settings panel dan customization",
+        "details": "Settings panel di sebelah kanan dengan opsi customization untuk setiap jenis dokumen (template, format, fields, styling)",
+        "status": "completed",
+        "priority": "medium"
+      },
+      "5": {
+        "id": "5",
+        "content": "Develop PDF export dan print functionality",
+        "details": "Implementasi generate PDF dari dokumen dan fitur print dengan styling yang proper",
+        "status": "completed",
+        "priority": "high"
+      },
+      "6": {
+        "id": "6",
+        "content": "Build user dashboard dan document management",
+        "details": "Halaman 'My Documents' untuk user login dengan fitur list, view, edit, delete dokumen yang sudah dibuat",
+        "status": "completed",
+        "priority": "high"
+      },
+      "7": {
+        "id": "7",
+        "content": "Database design dan implementation",
+        "details": "Design dan implementasi database schema untuk users, documents, templates, settings dengan Supabase",
+        "status": "completed",
+        "priority": "high"
+      }
+    }
+  }
+}
